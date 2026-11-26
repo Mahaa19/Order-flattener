@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/order_flattener/__init__.py
+src/order_flattener/cli.py
+src/order_flattener/flatten.py
+src/order_flattener/transform.py
+src/order_flattener.egg-info/PKG-INFO
+src/order_flattener.egg-info/SOURCES.txt
+src/order_flattener.egg-info/dependency_links.txt
+src/order_flattener.egg-info/entry_points.txt
+src/order_flattener.egg-info/requires.txt
+src/order_flattener.egg-info/top_level.txt
+tests/test_cli.py
+tests/test_flatten.py
+tests/test_transform.py

@@ -1,0 +1,15 @@
+{
+  "orderId": "ORD-1001",
+  "placedAt": "2026-11-02T09:30:00Z",
+  "customer": {
+    "id": "C-77",
+    "name": "Asha Rao",
+    "email": "asha@example.com",
+    "address": { "city": "Pune", "country": "IN" }
+  },
+  "items": [
+    { "sku": "A1", "name": "Keyboard", "qty": 2, "price": "1500.00", "tags": ["usb", "wired"] },
+    { "sku": "B2", "name": "Mouse", "qty": 1, "price": "700.50", "discount": { "percent": 10 } }
+  ],
+  "payment": { "method": "card", "status": "PAID" }
+}
